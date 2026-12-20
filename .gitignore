@@ -1,0 +1,4 @@
+data/raw/
+data/screening.db
+__pycache__/
+*.pyc
