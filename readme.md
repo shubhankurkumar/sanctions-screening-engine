@@ -2,7 +2,7 @@
 
 An end-to-end FinCrime compliance pipeline and **interactive threshold simulator** that ingests live **OFAC SDN & Alias (ALT)** watchlists into SQLite, benchmarks **Jaro-Winkler** vs. **Levenshtein Token Sort Ratio** against 5,000 synthetic customers, and models the operational trade-off between **False Positive alert volume** and **False Negative regulatory risk**.
 
-> **Live Interactive Simulator:** [Launch Streamlit App](<YOUR-STREAMLIT-APP-URL>) *(adjust matching thresholds, test asymmetric hybrid rules, and model L1 pod capacity in real time)*
+> **Live Interactive Simulator:** [Launch Streamlit App](<https://sanctions-screening-engine.streamlit.app/>) *(adjust matching thresholds, test asymmetric hybrid rules, and model L1 pod capacity in real time)*
 
 ---
 
